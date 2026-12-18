@@ -43,7 +43,7 @@ The free API service uses temporary local storage, so saved assessments may be l
 
 ## GitHub Pages frontend preview
 
-The GitHub Actions workflow also publishes the frontend to [GitHub Pages](https://ayansaha-cse-72.github.io/aquaguard/). This static preview does not include the FastAPI backend, so assessment data and API-powered features require the full-stack Render deployment above.
+Before the first deployment, a repository administrator must enable GitHub Pages under **Settings → Pages → Build and deployment → Source: GitHub Actions**. Then run **Deploy frontend to GitHub Pages** from the Actions tab. The site is published at [ayansaha-cse-72.github.io/aquaguard](https://ayansaha-cse-72.github.io/aquaguard/). This static preview does not include the FastAPI backend, so assessment data and API-powered features require the full-stack Render deployment above.
 
 ## Tests and build
 
