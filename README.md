@@ -41,6 +41,10 @@ Open `http://localhost:5173`. The API is available at `http://localhost:8000`; i
 
 The free API service uses temporary local storage, so saved assessments may be lost when it restarts. The app has no authentication; do not enter personal or sensitive information into a public deployment.
 
+## GitHub Pages frontend preview
+
+The GitHub Actions workflow also publishes the frontend to [GitHub Pages](https://ayansaha-cse-72.github.io/aquaguard/). This static preview does not include the FastAPI backend, so assessment data and API-powered features require the full-stack Render deployment above.
+
 ## Tests and build
 
 ```bash
