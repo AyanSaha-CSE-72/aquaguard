@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import io
+import os
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
@@ -38,9 +39,18 @@ app = FastAPI(
     description="Uncertainty-aware water-risk screening with an illustrative Bayesian network.",
     version="0.1.0",
 )
+frontend_url = os.getenv("FRONTEND_URL")
+if frontend_url and "://" not in frontend_url:
+    frontend_url = f"https://{frontend_url}"
+if frontend_url:
+    frontend_url = frontend_url.rstrip("/")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        *([frontend_url] if frontend_url else []),
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

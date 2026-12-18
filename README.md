@@ -34,6 +34,13 @@ npm run dev
 
 Open `http://localhost:5173`. The API is available at `http://localhost:8000`; interactive API documentation is at `http://localhost:8000/docs`. Set `VITE_API_URL` if the frontend should use a different backend URL.
 
+## Deploy to Render
+
+1. Sign in to [Render](https://render.com) and [deploy this repository](https://render.com/deploy?repo=https://github.com/AyanSaha-CSE-72/aquaguard).
+2. Render reads `render.yaml` to create the frontend and API services. When both finish deploying, open the `aquaguard-frontend` URL shown in the Render dashboard.
+
+The free API service uses temporary local storage, so saved assessments may be lost when it restarts. The app has no authentication; do not enter personal or sensitive information into a public deployment.
+
 ## Tests and build
 
 ```bash
